@@ -10,7 +10,7 @@ const SITE_CONFIG = {
 
   // 公式LINEの友だち追加URL（例: https://lin.ee/xxxxxxx）
   // 未設定（空文字）の間は、LINEボタンを押すと「準備中」のご案内とメールアドレスを表示します。
-  lineUrl: "",
+  lineUrl: "https://line.me/R/ti/p/@422pwgsi",
 
   // LINEのQRコード画像のパス（例: "/images/line-qr.png"）。PC表示のお問い合わせ欄に表示されます。
   lineQrImage: "",

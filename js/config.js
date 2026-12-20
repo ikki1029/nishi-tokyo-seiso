@@ -5,7 +5,7 @@
 const SITE_CONFIG = {
   businessName: "西東京清掃",
   representative: "増田一樹",
-  email: "nishitokyo-seido@dakara.org",
+  email: "nishitokyo-seiso@dakara.org",
   serviceArea: "東京都内",
 
   // 公式LINEの友だち追加URL（例: https://lin.ee/xxxxxxx）

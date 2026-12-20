@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 公開URL確定後、「https://SITE_URL」をすべて実際の公開URLに置き換えてください -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://SITE_URL/</loc><priority>1.0</priority></url>
+  <url><loc>https://SITE_URL/grave/</loc><priority>0.9</priority></url>
+  <url><loc>https://SITE_URL/apartment/</loc><priority>0.9</priority></url>
+  <url><loc>https://SITE_URL/about/</loc><priority>0.6</priority></url>
+  <url><loc>https://SITE_URL/terms/</loc><priority>0.3</priority></url>
+  <url><loc>https://SITE_URL/privacy/</loc><priority>0.3</priority></url>
+  <url><loc>https://SITE_URL/legal/</loc><priority>0.3</priority></url>
+</urlset>
